@@ -3,7 +3,7 @@
 # start working with latest vRA workflows based on Ansible roles.
 
 # Context variables
-TERRAFORM_VERSION=0.12.29
+TERRAFORM_VERSION=0.14.11
 
 # Starting with a Ubuntu system upgrade
 sudo apt-get update
